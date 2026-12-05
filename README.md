@@ -26,6 +26,11 @@ I evaluate AI-generated outputs against structured criteria, focusing on factual
 
 - [Visual evaluation portfolio](https://github.com/Geraldusoh/visual-evaluation-portfolio) — existing visual evaluation work.
 
+- [Reviewer QA case study](examples/reviewer-qa.md) — synthetic rubric scoring, pairwise ranking and reviewer adjudication.
+- [Cohen's kappa demonstration](examples/agreement.py) — reproducible Python agreement calculation using synthetic labels.
+
+These independent examples are illustrative, not client deliverables or production performance claims.
+
 ## Tools and methods
 
 ChatGPT, Claude, Gemini, Copilot, Perplexity; Python, pandas, NumPy, Jupyter, Excel and Google Sheets; Figma and Adobe Creative Cloud. Supporting methods include acceptance criteria, UAT, requirements analysis and process mapping.
