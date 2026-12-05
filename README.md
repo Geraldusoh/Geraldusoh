@@ -2,7 +2,7 @@
 
 I assess AI-generated outputs and review evaluation decisions against structured rubrics, with a focus on accuracy, instruction adherence, reasoning, multimodal fidelity and consistent scoring.
 
-[LinkedIn](https://www.linkedin.com/in/ehimwenma-usoh/) · [Visual portfolio](https://github.com/Geraldusoh/visual-evaluation-portfolio)
+[LinkedIn](https://www.linkedin.com/in/ehimwenma-usoh/) · [Agentic AI and visual case study](examples/agentic-visual-evaluation.md)
 
 ## Featured work
 
@@ -10,7 +10,9 @@ I assess AI-generated outputs and review evaluation decisions against structured
 | --- | --- |
 | [AI Reviewer QA](examples/reviewer-qa.md) | Rubric scoring, pairwise ranking, severity assessment and adjudication |
 | [Evaluation agreement — Python](examples/agreement.py) | Cohen's kappa and inter-rater consistency |
-| [Visual evaluation portfolio](https://github.com/Geraldusoh/visual-evaluation-portfolio) | Visual assessment and creative work |
+| [Agentic AI and visual evaluation](examples/agentic-visual-evaluation.md) | Iterative validation, visual QA, design reasoning |
+| [Presentation and spreadsheet QA](examples/document-qa.md) | Formula checks, source reconciliation, layout and severity |
+| [Fact-checking and hallucination review](examples/fact-checking.md) | Claim verification, evidence and corrective feedback |
 
 Independent examples use synthetic data and are not client deliverables or production performance claims.
 
@@ -27,6 +29,12 @@ Independent examples use synthetic data and are not client deliverables or produ
 | Agentic AI evaluation | Tool-use and workflow validation |
 | UX/UI and design evaluation | Spreadsheet and presentation QA |
 | Survey competency | Response assessment and data quality |
+
+## UX/UI and creative AI evaluation
+
+**Figma · Adobe Creative Cloud · Adobe Lightroom · CapCut**
+
+Brief interpretation, visual prompt adherence, AI-generated website evaluation, design reasoning, image editing and retouching, screen recording and workflow demonstration. Review priorities include visual hierarchy, layout, legibility, composition, fidelity and acceptance criteria.
 
 ## Tools and methods
 
