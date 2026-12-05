@@ -1,54 +1,48 @@
-# Hi, I'm Ehimwenma Usoh
+# Ehimwenma Usoh
 
-### Business Analysis · AI Evaluation · Quality Assurance
+### AI Evaluator | AI Reviewer | Multimodal Quality Assurance
 
-Based in London, I bring together business analysis project experience, a Business Management background and skills in evaluating AI-generated content. I’m interested in making processes clearer, translating business needs into practical requirements and checking whether solutions meet their intended purpose.
+London, United Kingdom
 
-## What I bring
+I evaluate AI-generated outputs against structured criteria, focusing on factual accuracy, instruction adherence, reasoning, language quality and visual fidelity. My approach combines evidence-based scoring, clear reviewer feedback and consistent application of evaluation standards.
 
-- **Business analysis:** requirements elicitation, stakeholder discussions, business requirements documentation, user stories and acceptance criteria.
-- **Process improvement:** as-is and to-be process analysis, BPMN process mapping, gap analysis and Lean principles.
-- **Delivery support:** requirements review, stakeholder communication, data validation, user acceptance testing and change documentation.
-- **AI evaluation:** rubric-based assessment, human preference ranking, instruction-following checks, factual accuracy and hallucination detection.
-- **Multimodal quality review:** assessing text and images against prompt requirements and providing clear, evidence-based feedback.
+## Core competencies
 
-## Selected project experience
+| Area | Methods |
+| --- | --- |
+| LLM and generalist evaluation | Instruction following, reasoning, relevance, response quality |
+| Reviewer quality assurance | Annotation audits, error classification, severity assessment, corrective feedback |
+| Rubric-based assessment | Acceptance criteria, scoring anchors, grading justifications |
+| Pairwise evaluation | Side-by-side comparison, preference ranking, evidence-based rationale |
+| Fact-checking | Source verification, hallucination detection, unsupported claims |
+| Multimodal evaluation | Text, image, video and audio quality assessment |
+| Language assessment | English fluency, grammar, coherence and test scoring |
+| Evaluation consistency | Calibration, inter-rater agreement, Cohen's kappa and drift monitoring |
+| Agentic AI | Workflow validation, tool-use assessment and prompt refinement |
+| Visual and document QA | UX/UI, design reasoning, spreadsheet and presentation quality checks |
+| Survey competency | Survey design, response assessment and data quality |
 
-### BookMe Self-Scheduler — Tritek project programme
+## Selected portfolio
 
-**Role: Business Analyst, Project Insight team**
-
-Contributed to analysis for a proposed no-code consultation booking solution. The project explored self-service scheduling, calendar synchronisation, time-zone handling and automated reminders to address manual booking coordination.
-
-The team’s business case compared alternative approaches and considered requirements, expected benefits, integration risks and adoption. Benefits described in the project were forecasts, rather than verified operational results.
-
-### Project Lux — Tritek project programme
-
-**Role: Business Analyst, project team**
-
-Participated in requirements discovery for the Luxemporium marketplace, including a team review of sponsor elicitation questions. Team documentation covered functional and non-functional requirements, stakeholder analysis and versioned requirements review across customer registration, product discovery, checkout and order handling.
-
-These were collaborative programme projects. My portfolio distinguishes my contribution from team deliverables.
+- [Visual evaluation portfolio](https://github.com/Geraldusoh/visual-evaluation-portfolio) — existing visual evaluation work.
 
 ## Tools and methods
 
-**Analysis and visualisation:** Microsoft Excel, Microsoft Visio, Power BI and Google Sheets  
-**Delivery and collaboration:** Jira, Confluence, Azure DevOps, Basecamp and PowerPoint  
-**Methods:** BPMN, requirements prioritisation, process analysis, UAT and structured quality review
+ChatGPT, Claude, Gemini, Copilot, Perplexity; Python, pandas, NumPy, Jupyter, Excel and Google Sheets; Figma and Adobe Creative Cloud. Supporting methods include acceptance criteria, UAT, requirements analysis and process mapping.
 
 ## Education and professional development
 
-- **BSc (Hons) Business Management** — University of Roehampton, London
-- **Diploma in Law** — University of Benin
-- **Business Analysis Training** — Tritek Consulting
-- **Business Analysis: Managing Use Cases; Advanced Process Mapping** — Udemy
+- BSc (Hons) Business Management, University of Roehampton — Upper Second-Class Honours (2:1)
+- Diploma in Law, University of Benin
+- Professional development in prompt engineering, AI agents and rubrics
+- Business Analysis Training — Tritek Consulting
 
-## Portfolio direction
+## Supporting business analysis experience
 
-I’m developing this portfolio around business analysis case studies, original AI evaluation examples and small workflow automation demonstrations. New independent demonstrations will be labelled separately from previous project experience.
+Collaborative Tritek programme projects included BookMe Self-Scheduler (requirements and booking workflow analysis) and Project Lux (marketplace requirements discovery). These were team projects; forecast benefits were not verified operational outcomes.
 
-## Let's connect
+## Connect
 
-I’m interested in business analysis, AI evaluation, quality assurance and project support opportunities, including remote collaboration.
+Open to AI evaluation, reviewer, generalist and quality assurance opportunities.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/ehimwenma-usoh/)
+[LinkedIn](https://www.linkedin.com/in/ehimwenma-usoh/)
