@@ -1,35 +1,32 @@
-# Ehimwenma Usoh
+![Ehimwenma Usoh — AI Evaluator and Reviewer, London](assets/profile-banner.svg)
 
-### AI Evaluator | AI Reviewer | Multimodal Quality Assurance
+I assess AI-generated outputs and review evaluation decisions against structured rubrics, with a focus on accuracy, instruction adherence, reasoning, multimodal fidelity and consistent scoring.
 
-London, United Kingdom
+[LinkedIn](https://www.linkedin.com/in/ehimwenma-usoh/) · [Visual portfolio](https://github.com/Geraldusoh/visual-evaluation-portfolio)
 
-I evaluate AI-generated outputs against structured criteria, focusing on factual accuracy, instruction adherence, reasoning, language quality and visual fidelity. My approach combines evidence-based scoring, clear reviewer feedback and consistent application of evaluation standards.
+## Featured work
 
-## Core competencies
-
-| Area | Methods |
+| Project | What it demonstrates |
 | --- | --- |
-| LLM and generalist evaluation | Instruction following, reasoning, relevance, response quality |
-| Reviewer quality assurance | Annotation audits, error classification, severity assessment, corrective feedback |
-| Rubric-based assessment | Acceptance criteria, scoring anchors, grading justifications |
-| Pairwise evaluation | Side-by-side comparison, preference ranking, evidence-based rationale |
-| Fact-checking | Source verification, hallucination detection, unsupported claims |
-| Multimodal evaluation | Text, image, video and audio quality assessment |
-| Language assessment | English fluency, grammar, coherence and test scoring |
-| Evaluation consistency | Calibration, inter-rater agreement, Cohen's kappa and drift monitoring |
-| Agentic AI | Workflow validation, tool-use assessment and prompt refinement |
-| Visual and document QA | UX/UI, design reasoning, spreadsheet and presentation quality checks |
-| Survey competency | Survey design, response assessment and data quality |
+| [AI Reviewer QA](examples/reviewer-qa.md) | Rubric scoring, pairwise ranking, severity assessment and adjudication |
+| [Evaluation agreement — Python](examples/agreement.py) | Cohen's kappa and inter-rater consistency |
+| [Visual evaluation portfolio](https://github.com/Geraldusoh/visual-evaluation-portfolio) | Visual assessment and creative work |
 
-## Selected portfolio
+Independent examples use synthetic data and are not client deliverables or production performance claims.
 
-- [Visual evaluation portfolio](https://github.com/Geraldusoh/visual-evaluation-portfolio) — existing visual evaluation work.
+## Professional specialisations
 
-- [Reviewer QA case study](examples/reviewer-qa.md) — synthetic rubric scoring, pairwise ranking and reviewer adjudication.
-- [Cohen's kappa demonstration](examples/agreement.py) — reproducible Python agreement calculation using synthetic labels.
-
-These independent examples are illustrative, not client deliverables or production performance claims.
+| Evaluation | Review and quality assurance |
+| --- | --- |
+| LLM and generalist evaluation | Annotation auditing and corrective feedback |
+| Rubric-based grading | Calibration and drift monitoring |
+| Side-by-side preference ranking | Error classification and severity assessment |
+| Fact-checking and hallucination detection | Evidence verification and adjudication |
+| Text, image, video and audio assessment | Multimodal fidelity and instruction adherence |
+| English language assessment | Fluency, coherence and test scoring |
+| Agentic AI evaluation | Tool-use and workflow validation |
+| UX/UI and design evaluation | Spreadsheet and presentation QA |
+| Survey competency | Response assessment and data quality |
 
 ## Tools and methods
 
